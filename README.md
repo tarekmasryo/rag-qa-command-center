@@ -221,31 +221,6 @@ It is a self-contained evaluation command center over bundled synthetic/offline 
 
 ---
 
-## Suggested GitHub About
-
-```text
-RAG QA command center for retrieval quality, hallucination exposure, config trade-offs, trace review, and review-policy simulation.
-```
-
-## Suggested topics
-
-```text
-rag
-rag-evaluation
-streamlit
-plotly
-llm-evaluation
-retrieval-augmented-generation
-hallucination-detection
-policy-simulation
-trace-review
-data-visualization
-python
-synthetic-data
-```
-
----
-
 ## License
 
 MIT License.
