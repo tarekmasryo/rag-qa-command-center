@@ -39,6 +39,10 @@ h1, h2, h3 {
   padding: 14px 14px 12px 14px;
 }
 
+[data-testid="stMetricValue"] {
+  font-size: clamp(1.1rem, 1.7vw, 2.25rem);
+}
+
 [data-testid="stDataFrame"] {
   border-radius: 12px;
 }
